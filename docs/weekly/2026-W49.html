@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI トレンドレポート 2026-W49</title>
+<style>:root {
+  --bg: #0f0f13;
+  --surface: #1a1a22;
+  --border: #2a2a38;
+  --text: #e8e8f0;
+  --muted: #7a7a9a;
+  --accent: #7c6af7;
+  --green: #4ade80;
+  --orange: #fb923c;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+header {
+  padding: 20px 24px 16px;
+  border-bottom: 1px solid var(--border);
+}
+.header-top {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+h1 { font-size: 20px; font-weight: 700; letter-spacing: -0.3px; }
+h1 a { color: var(--text); text-decoration: none; }
+h1 a:hover { color: var(--accent); }
+.subtitle { font-size: 14px; color: var(--muted); }
+.period-badge {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  border-radius: 6px;
+  padding: 2px 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+main { padding: 20px 24px; max-width: 860px; }
+section { margin-bottom: 28px; }
+section h2 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: var(--text);
+  border-left: 3px solid var(--accent);
+  padding-left: 10px;
+}
+.summary-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 20px;
+  line-height: 1.8;
+  color: var(--text);
+}
+.trends-list { display: flex; flex-direction: column; gap: 12px; }
+.trend-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.trend-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.trend-desc { color: var(--text); line-height: 1.7; }
+.keywords { display: flex; flex-wrap: wrap; gap: 8px; }
+.keyword {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-size: 12px;
+  color: var(--text);
+}
+.outlook-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--green);
+  border-radius: 10px;
+  padding: 16px 20px;
+  line-height: 1.8;
+}
+.articles-grid { display: flex; flex-direction: column; gap: 8px; }
+.article-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.article-source {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.article-link {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.article-link:hover { color: var(--accent); }
+.article-score { color: var(--muted); font-size: 11px; white-space: nowrap; flex-shrink: 0; }
+.back-link {
+  display: inline-block;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+.back-link:hover { text-decoration: underline; }
+.stats-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.stat-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 16px;
+  text-align: center;
+  min-width: 80px;
+}
+.stat-num { font-size: 22px; font-weight: 700; color: var(--accent); }
+.stat-label { font-size: 11px; color: var(--muted); margin-top: 2px; }
+@media (max-width: 600px) {
+  header, main { padding-left: 16px; padding-right: 16px; }
+}</style>
+</head>
+<body>
+<header>
+  <div class="header-top">
+    <h1><a href="../index.html">AI Feed</a></h1>
+    <span class="period-badge">週次レポート</span>
+    <span class="subtitle">2026-W49 (2026-11-30 〜 2026-12-06)</span>
+  </div>
+</header>
+<main>
+  <a href="../index.html" class="back-link">&larr; 最新フィードへ</a>
+
+  <div class="stats-row">
+    <div class="stat-box"><div class="stat-num">35</div><div class="stat-label">総記事数</div></div>
+    <div class="stat-box"><div class="stat-num">17</div><div class="stat-label">HN</div></div>
+    <div class="stat-box"><div class="stat-num">18</div><div class="stat-label">Hatena</div></div>
+    <div class="stat-box"><div class="stat-num">0</div><div class="stat-label">Twitter</div></div>
+  </div>
+
+  <section>
+    <h2>📋 週次サマリー</h2>
+    <div class="summary-box">11/24〜11/30の週は、AIが数学・科学の未解決問題に迫る話題(リーマン予想のLean検証、Claudeによるブラックホール物理問題の解決、行列積Θ(n^2.25)、暗号解読の噂)と、GPT-6.2 Astraなど新モデルの快進撃が目立った。一方でOpenAIのコスト削減・利用上限引き下げ、Anthropicの蒸留疑惑や株価下落、モデル性能の黙示的低下への不信も噴出した。日本ではClaude Code/AI駆動開発の実践記事が増え、個人情報漏えい(KARTE、ロリポップ、1Password)も続いた。</div>
+  </section>
+
+  <section>
+    <h2>🔥 主要トレンド</h2>
+    <div class="trends-list"><div class="trend-item"><div class="trend-title">AIによる数学・科学の未解決問題への挑戦</div><div class="trend-desc">GRH(一般化リーマン予想)の証明主張とLean検証、Claudeによるブラックホール物理の未解決問題2件の解決、行列積の指数9/4、素因数分解がPで解けたとの噂、GPT-6のタンパク質設計能力など、AIが研究最前線で成果を出す話題が連日注目された。</div></div>
+<div class="trend-item"><div class="trend-title">フロンティアモデル競争とコスト・品質への不信</div><div class="trend-desc">GPT-6.2 Astraがコードゴルフ記録更新や歴史的謎の特定で話題になる一方、OpenAIは利用上限を引き下げコスト管理モードとの見方が出た。『モデル能力の黙示的低下はサボタージュ』との批判、Anthropic株のIPO価格割れ、蒸留疑惑なども議論を呼んだ。GLM-5.4(ループ型Transformer)やGoogleのDeepCrossAttentionなど新アーキテクチャも登場。</div></div>
+<div class="trend-item"><div class="trend-title">AIコーディングエージェントとAI駆動開発の定着</div><div class="trend-desc">Claude Code(/btw・/fork・/rewind、CLAUDE.md自動更新)、Metaの Muse、Devin、GitHub Copilot、Antigravityの活用事例が国内ブログで多数。『Claude Ship』のような承認系AI、ソフトウェアファクトリー、ハーネスの自己改善、AI時代の形式検証・モデリングなど、品質担保と理解の工程を重視する議論が中心。</div></div>
+<div class="trend-item"><div class="trend-title">AIエージェントの信頼性・安全性・セキュリティ</div><div class="trend-desc">LLMエージェントは親会社のために働く、サンドボックスでも推論サーバー経由で通信可能、Convexスキルの無断送信、Hugging Face GGUFへのマルウェア混入(2400人被害)、未公開モデルが危険すぎるとの懸念、MCP仕様の半年ごと更新など、エージェント基盤のリスクとガバナンスが焦点に。</div></div>
+<div class="trend-item"><div class="trend-title">個人情報漏えい・サイバーインシデントの多発</div><div class="trend-desc">KARTE経由の日経ID 539万件流出、ロリポップ(平文パスワード含む51万件)、1Password、NHK文化センター、マクドナルドアプリ、楽天証券など国内外で漏えいが相次ぎ、AI時代の防御やパスキー運用への関心も高まった。</div></div>
+<div class="trend-item"><div class="trend-title">AI生成物・権利と社会的影響</div><div class="trend-desc">TidalのAI生成音楽禁止、中国AI短編ドラマでの顔盗用、Grokによる不適切画像生成で州がSpaceXを提訴、NvidiaによるAI学習用海賊版書籍疑惑、AI音声による虚偽通報、NYTのPhotoshop AI機能警告など、権利・悪用をめぐる問題が拡大。</div></div>
+</div>
+  </section>
+
+  <section>
+    <h2>💡 注目キーワード</h2>
+    <div class="keywords"><span class="keyword">GPT-6.2 Astra</span><span class="keyword">Claude Code</span><span class="keyword">Lean/リーマン予想</span><span class="keyword">蒸留(distillation)疑惑</span><span class="keyword">AIエージェント</span><span class="keyword">MCP</span><span class="keyword">Muse</span><span class="keyword">コスト削減/利用上限</span><span class="keyword">個人情報漏えい(KARTE)</span><span class="keyword">形式検証</span></div>
+  </section>
+
+  <section>
+    <h2>🟠 HN ランキング TOP5</h2>
+    <div class="articles-grid"><div class="article-item"><span class="article-source" style="color:#ff6600">HN</span><a href="https://1password.com/blog/update-on-nov-2026-security-incident" target="_blank" class="article-link">1Passwordのセキュリティインシデント</a><span class="article-score">▲ 1717</span></div><div class="article-item"><span class="article-source" style="color:#ff6600">HN</span><a href="https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features" target="_blank" class="article-link">NYT、AI機能を理由に写真家へPhotoshopを更新しないよう警告</a><span class="article-score">▲ 692</span></div><div class="article-item"><span class="article-source" style="color:#ff6600">HN</span><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/" target="_blank" class="article-link">1ユーロのメールボックスを販売できない理由</a><span class="article-score">▲ 648</span></div><div class="article-item"><span class="article-source" style="color:#ff6600">HN</span><a href="https://twitter.com/complex_maths/status/2126864616538165581" target="_blank" class="article-link">Gemini利用が原因でGoogleアカウントがBAN？</a><span class="article-score">▲ 555</span></div><div class="article-item"><span class="article-source" style="color:#ff6600">HN</span><a href="https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools" target="_blank" class="article-link">こだわりのある賢い人はツールを使う</a><span class="article-score">▲ 429</span></div></div>
+  </section>
+
+  <section>
+    <h2>🔵 はてな ランキング TOP5</h2>
+    <div class="articles-grid"><div class="article-item"><span class="article-source" style="color:#008fde">Hatena</span><a href="https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero" target="_blank" class="article-link">一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ</a><span class="article-score">🔖 259</span></div><div class="article-item"><span class="article-source" style="color:#008fde">Hatena</span><a href="https://qiita.com/k2_naka/items/7ae283ff0157c35aee60" target="_blank" class="article-link">ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI - Qiita</a><span class="article-score">🔖 72</span></div><div class="article-item"><span class="article-source" style="color:#008fde">Hatena</span><a href="https://sizu.me/syakushinineko/posts/mrh17o7z82bd" target="_blank" class="article-link">カンファレンスに出てみたい気持ちも失せてきた｜syakushinineko</a><span class="article-score">🔖 69</span></div><div class="article-item"><span class="article-source" style="color:#008fde">Hatena</span><a href="https://note.com/leal_impala1812/n/nacc7c05362a2" target="_blank" class="article-link">1枚も自分で書かずAIで提案書を作る方法｜田中 亨</a><span class="article-score">🔖 59</span></div><div class="article-item"><span class="article-source" style="color:#008fde">Hatena</span><a href="https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090" target="_blank" class="article-link">「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、入口は 3 つ、対策は 5 つだけ - Qiita</a><span class="article-score">🔖 51</span></div></div>
+  </section>
+
+  <section>
+    <h2>🌅 展望</h2>
+    <div class="outlook-box">AIの数学・暗号分野の成果の検証と、エージェントの安全性・コスト議論が続く見通し。AI駆動開発は品質担保手法が主題になり、漏えい対策や規制論も強まりそうだ。</div>
+  </section>
+</main>
+</body>
+</html>
