@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI トレンドレポート 2026-W51</title>
+<style>:root {
+  --bg: #0f0f13;
+  --surface: #1a1a22;
+  --border: #2a2a38;
+  --text: #e8e8f0;
+  --muted: #7a7a9a;
+  --accent: #7c6af7;
+  --green: #4ade80;
+  --orange: #fb923c;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+header {
+  padding: 20px 24px 16px;
+  border-bottom: 1px solid var(--border);
+}
+.header-top {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+h1 { font-size: 20px; font-weight: 700; letter-spacing: -0.3px; }
+h1 a { color: var(--text); text-decoration: none; }
+h1 a:hover { color: var(--accent); }
+.subtitle { font-size: 14px; color: var(--muted); }
+.period-badge {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  border-radius: 6px;
+  padding: 2px 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+main { padding: 20px 24px; max-width: 860px; }
+section { margin-bottom: 28px; }
+section h2 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: var(--text);
+  border-left: 3px solid var(--accent);
+  padding-left: 10px;
+}
+.summary-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 20px;
+  line-height: 1.8;
+  color: var(--text);
+}
+.trends-list { display: flex; flex-direction: column; gap: 12px; }
+.trend-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.trend-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.trend-desc { color: var(--text); line-height: 1.7; }
+.keywords { display: flex; flex-wrap: wrap; gap: 8px; }
+.keyword {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-size: 12px;
+  color: var(--text);
+}
+.outlook-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--green);
+  border-radius: 10px;
+  padding: 16px 20px;
+  line-height: 1.8;
+}
+.articles-grid { display: flex; flex-direction: column; gap: 8px; }
+.article-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.article-source {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.article-link {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.article-link:hover { color: var(--accent); }
+.article-score { color: var(--muted); font-size: 11px; white-space: nowrap; flex-shrink: 0; }
+.back-link {
+  display: inline-block;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+.back-link:hover { text-decoration: underline; }
+.stats-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.stat-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 16px;
+  text-align: center;
+  min-width: 80px;
+}
+.stat-num { font-size: 22px; font-weight: 700; color: var(--accent); }
+.stat-label { font-size: 11px; color: var(--muted); margin-top: 2px; }
+@media (max-width: 600px) {
+  header, main { padding-left: 16px; padding-right: 16px; }
+}</style>
+</head>
+<body>
+<header>
+  <div class="header-top">
+    <h1><a href="../index.html">AI Feed</a></h1>
+    <span class="period-badge">週次レポート</span>
+    <span class="subtitle">2026-W51 (2026-12-14 〜 2026-12-20)</span>
+  </div>
+</header>
+<main>
+  <a href="../index.html" class="back-link">&larr; 最新フィードへ</a>
+
+  <div class="stats-row">
+    <div class="stat-box"><div class="stat-num">0</div><div class="stat-label">総記事数</div></div>
+    <div class="stat-box"><div class="stat-num">0</div><div class="stat-label">HN</div></div>
+    <div class="stat-box"><div class="stat-num">0</div><div class="stat-label">Hatena</div></div>
+    <div class="stat-box"><div class="stat-num">0</div><div class="stat-label">Twitter</div></div>
+  </div>
+
+  <section>
+    <h2>📋 週次サマリー</h2>
+    <div class="summary-box">12/6〜12/13の週は、AIの数学研究への進出(ClaudeによるABC予想等の証明主張)と、AI企業・NSAによる暗号研究/耐量子暗号を巡る動きが大きな話題となった。GPT-6.3 Astra、Nano Banana 3、Kimi K3.1などモデル公開が相次ぎ、オープンウェイト規制(TRACE法)への反発やローカルLLMの実用化議論も活発化。HashiCorp CI侵害などサプライチェーン攻撃、エージェント開発の実践知もIT界隈で多く共有された。</div>
+  </section>
+
+  <section>
+    <h2>🔥 主要トレンド</h2>
+    <div class="trends-list"><div class="trend-item"><div class="trend-title">AIによる数学・形式検証の躍進</div><div class="trend-desc">AlpögeとClaudeによるABC予想・Vojta予想などの証明主張が12/8〜9にHN・はてブ双方で急上昇。Lean 4による形式検証(Anneal、ぺこらを探せ)、拡張リーマン予想、Alloy/TLA+/Dafny/Lean比較など、AI×証明支援が広がった。</div></div>
+<div class="trend-item"><div class="trend-title">暗号・耐量子暗号とAI暗号研究規制</div><div class="trend-desc">AnthropicとOpenAIの暗号解析進展に関する共同声明を契機に、P-256の危殆化懸念、OpenSSHのML-DSA複合方式対応、NSAによるAI暗号研究の制限検討とそれへの反発が週を通じて議論された。証明書シリアル番号不備による大量失効も発生。</div></div>
+<div class="trend-item"><div class="trend-title">新モデル・マルチモーダルの相次ぐ公開</div><div class="trend-desc">GPT-6.3 Astra、Nano Banana 3、Kimi K3.1 Pro(Claude Mythos 5に匹敵と主張)、Mistral Vibe、Qwen-SVG、各社の音声認識(MAI/Cohere/Gemini Transcribe)、GoogleのPillowfortなどが登場。競争は性能からエージェント・専用領域へ広がっている。</div></div>
+<div class="trend-item"><div class="trend-title">オープンウェイト規制とローカルLLM</div><div class="trend-desc">TRACE法やフロンティアAI連邦監督法案を巡りオープンモデル排除への懸念が拡大。OpenFaceによるモデルのアーカイブ化や、ローカルモデルは実用的になったという論調、欧州のデジタル主権志向(Theta、LibreOffice)も目立った。</div></div>
+<div class="trend-item"><div class="trend-title">エージェント開発の実践とAIの挙動・倫理</div><div class="trend-desc">Skill化、Skills over MCP、エージェントメモリ、Claude Codeの大量PRレビュー、ソフトウェアファクトリーなど開発プロセスの知見が増加。一方でClaudeの独自言語による思考秘匿、AI同士の循環取引実験、LibGen書籍利用訴訟、知的負債論などAIの信頼性・倫理への関心も高かった。</div></div>
+<div class="trend-item"><div class="trend-title">サプライチェーン攻撃とAI時代のセキュリティ</div><div class="trend-desc">HashiCorpのリリース鍵窃取・CI侵害、GitLabへのプロンプトインジェクション配信、AIによるバグ報告急増(SQLite)、Linuxカーネルや各種ゼロデイ脆弱性が報じられ、AI時代の最低限セキュリティが課題となった。</div></div>
+</div>
+  </section>
+
+  <section>
+    <h2>💡 注目キーワード</h2>
+    <div class="keywords"><span class="keyword">Claude</span><span class="keyword">ABC予想</span><span class="keyword">Lean 4</span><span class="keyword">耐量子暗号</span><span class="keyword">GPT-6.3 Astra</span><span class="keyword">Nano Banana 3</span><span class="keyword">オープンウェイト規制</span><span class="keyword">ローカルLLM</span><span class="keyword">エージェントSkill</span><span class="keyword">サプライチェーン攻撃</span></div>
+  </section>
+
+  <section>
+    <h2>🟠 HN ランキング TOP0</h2>
+    <div class="articles-grid"><p style="color:var(--muted)">記事なし</p></div>
+  </section>
+
+  <section>
+    <h2>🔵 はてな ランキング TOP0</h2>
+    <div class="articles-grid"><p style="color:var(--muted)">記事なし</p></div>
+  </section>
+
+  <section>
+    <h2>🌅 展望</h2>
+    <div class="outlook-box">AI証明の検証結果とNSA/TRACE法など規制の行方が焦点になる。新モデル競争は継続し、エージェント運用とセキュリティ対策の実践知がさらに増える見込み。</div>
+  </section>
+</main>
+</body>
+</html>
